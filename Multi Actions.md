@@ -37,23 +37,23 @@ Three types of blocks are available:
 # Blocks
 
 ## Functionnality
-<a href="#audio-play"><img src="multi-actions/icons/audio-play.png?raw=true" alt="Audio Play" title="Audio Play" /></a>
-<a href="#audio-stop"><img src="multi-actions/icons/audio-stop.png?raw=true" alt="Audio Stop" title="Audio Stop" /></a>
-<a href="#cooldown"><img src="multi-actions/icons/cooldown.png?raw=true" alt="Cooldown" title="Cooldown" /></a>
-<a href="#http-request"><img src="multi-actions/icons/http-request.png?raw=true" alt="HTTP Request" title="HTTP Request" /></a>
-<a href="#socket-request"><img src="multi-actions/icons/socket-request.png?raw=true" alt="Socket Request" title="Socket Request" /></a>
-<a href="#websocket-request"><img src="multi-actions/icons/websocket-request.png?raw=true" alt="WebSocket Request" title="WebSocket Request" /></a>
-<a href="#kill-app"><img src="multi-actions/icons/kill-app.png?raw=true" alt="Kill App" title="Kill App" /></a>
-<a href="#launch-app"><img src="multi-actions/icons/launch-app.png?raw=true" alt="Launch App" title="Launch App" /></a>
-<a href="#notification"><img src="multi-actions/icons/notification.png?raw=true" alt="Notification" title="Notification" /></a>
-<a href="#open-url"><img src="multi-actions/icons/open-url.png?raw=true" alt="Open URL" title="Open URL" /></a>
-<a href="#scripts-manager-launch"><img src="multi-actions/icons/launch.png?raw=true" alt="Scripts Manager Launch" title="Scripts Manager Launch" /></a>
-<a href="#self-timer"><img src="multi-actions/icons/self-timer.png?raw=true" alt="Self-Timer" title="Self-Timer" /></a>
-<a href="#toggle-block"><img src="multi-actions/icons/toggle-block.png?raw=true" alt="Toggle Block" title="Toggle Block" /></a>
-<a href="#variable-condition"><img src="multi-actions/icons/variable-condition.png?raw=true" alt="Variable Condition" title="Variable Condition" /></a>
-<a href="#variable-increment"><img src="multi-actions/icons/variable-increment.png?raw=true" alt="Variable Increment" title="Variable Increment" /></a>
-<a href="#variable-setter"><img src="multi-actions/icons/variable-setter.png?raw=true" alt="Variable Setter" title="Variable Setter" /></a>
-<a href="#variable-remove"><img src="multi-actions/icons/variable-remove.png?raw=true" alt="Variable Remove" title="Variable Remove" /></a>
+<a href="#audio-play"><img src="multi-actions/blocks/audio-play.png?raw=true" alt="Audio Play" title="Audio Play" /></a>
+<a href="#audio-stop"><img src="multi-actions/blocks/audio-stop.png?raw=true" alt="Audio Stop" title="Audio Stop" /></a>
+<a href="#cooldown"><img src="multi-actions/blocks/cooldown.png?raw=true" alt="Cooldown" title="Cooldown" /></a>
+<a href="#http-request"><img src="multi-actions/blocks/http-request.png?raw=true" alt="HTTP Request" title="HTTP Request" /></a>
+<a href="#socket-request"><img src="multi-actions/blocks/socket-request.png?raw=true" alt="Socket Request" title="Socket Request" /></a>
+<a href="#websocket-request"><img src="multi-actions/blocks/websocket-request.png?raw=true" alt="WebSocket Request" title="WebSocket Request" /></a>
+<a href="#kill-app"><img src="multi-actions/blocks/kill-app.png?raw=true" alt="Kill App" title="Kill App" /></a>
+<a href="#launch-app"><img src="multi-actions/blocks/launch-app.png?raw=true" alt="Launch App" title="Launch App" /></a>
+<a href="#notification"><img src="multi-actions/blocks/notification.png?raw=true" alt="Notification" title="Notification" /></a>
+<a href="#open-url"><img src="multi-actions/blocks/open-url.png?raw=true" alt="Open URL" title="Open URL" /></a>
+<a href="#scripts-manager-launch"><img src="multi-actions/blocks/launch.png?raw=true" alt="Scripts Manager Launch" title="Scripts Manager Launch" /></a>
+<a href="#self-timer"><img src="multi-actions/blocks/self-timer.png?raw=true" alt="Self-Timer" title="Self-Timer" /></a>
+<a href="#toggle-block"><img src="multi-actions/blocks/toggle-block.png?raw=true" alt="Toggle Block" title="Toggle Block" /></a>
+<a href="#variable-condition"><img src="multi-actions/blocks/variable-condition.png?raw=true" alt="Variable Condition" title="Variable Condition" /></a>
+<a href="#variable-increment"><img src="multi-actions/blocks/variable-increment.png?raw=true" alt="Variable Increment" title="Variable Increment" /></a>
+<a href="#variable-setter"><img src="multi-actions/blocks/variable-setter.png?raw=true" alt="Variable Setter" title="Variable Setter" /></a>
+<a href="#variable-remove"><img src="multi-actions/blocks/variable-remove.png?raw=true" alt="Variable Remove" title="Variable Remove" /></a>
 
 ### Audio Play
 
@@ -296,7 +296,7 @@ Three types of blocks are available:
 </table>
 
 ## Discord
-<a href="#webhook"><img src="multi-actions/icons/discord-webhook.png?raw=true" alt="Webhook" title="Discord - Webhook" /></a>
+<a href="#webhook"><img src="multi-actions/blocks/discord-webhook.png?raw=true" alt="Webhook" title="Discord - Webhook" /></a>
 
 ### Webhook
 
@@ -319,61 +319,61 @@ Three types of blocks are available:
 </table>
 
 ## OBS Studio
-<a href="#connection"><img src="multi-actions/icons/obs-studio-connection.png?raw=true" alt="Connection" title="OBS Studio - Connection" /></a>
-<a href="#exit"><img src="multi-actions/icons/obs-studio-exit.png?raw=true" alt="Exit" title="OBS Studio - Exit" /></a>
-<a href="#recording"><img src="multi-actions/icons/obs-studio-recording.png?raw=true" alt="Recording" title="OBS Studio - Recording" /></a>
-<a href="#replay"><img src="multi-actions/icons/obs-studio-replay.png?raw=true" alt="Replay" title="OBS Studio - Replay" /></a>
-<a href="#save-replay"><img src="multi-actions/icons/obs-studio-save-replay.png?raw=true" alt="Save Replay" title="OBS Studio - Save Replay" /></a>
-<a href="#set-text"><img src="multi-actions/icons/obs-studio-set-text.png?raw=true" alt="Set Text" title="OBS Studio - Set Text" /></a>
-<a href="#streaming"><img src="multi-actions/icons/obs-studio-streaming.png?raw=true" alt="Streaming" title="OBS Studio - Streaming" /></a>
-<a href="#switch-scene"><img src="multi-actions/icons/obs-studio-switch-scene.png?raw=true" alt="Switch Scene" title="OBS Studio - Switch Scene" /></a>
-<a href="#source-selected"><img src="multi-actions/icons/obs-studio-source-selected.png?raw=true" alt="Source Selected" title="OBS Studio - Source Selected" /></a>
-<a href="#lock-source"><img src="multi-actions/icons/obs-studio-lock-source.png?raw=true" alt="Lock Source" title="OBS Studio - Lock Source" /></a>
-<a href="#toggle-source"><img src="multi-actions/icons/obs-studio-toggle-source.png?raw=true" alt="Toggle Source" title="OBS Studio - Toggle Source" /></a>
-<a href="#toggle-filter"><img src="multi-actions/icons/obs-studio-toggle-filter.png?raw=true" alt="Toggle Filter" title="OBS Studio - Toggle Filter" /></a>
-<a href="#virtualcam"><img src="multi-actions/icons/obs-studio-virtualcam.png?raw=true" alt="Virtual Camera" title="OBS Studio - Virtual Camera" /></a>
+<a href="#connection"><img src="multi-actions/blocks/obs-studio-connection.png?raw=true" alt="Connection" title="OBS Studio - Connection" /></a>
+<a href="#exit"><img src="multi-actions/blocks/obs-studio-exit.png?raw=true" alt="Exit" title="OBS Studio - Exit" /></a>
+<a href="#recording"><img src="multi-actions/blocks/obs-studio-recording.png?raw=true" alt="Recording" title="OBS Studio - Recording" /></a>
+<a href="#replay"><img src="multi-actions/blocks/obs-studio-replay.png?raw=true" alt="Replay" title="OBS Studio - Replay" /></a>
+<a href="#save-replay"><img src="multi-actions/blocks/obs-studio-save-replay.png?raw=true" alt="Save Replay" title="OBS Studio - Save Replay" /></a>
+<a href="#set-text"><img src="multi-actions/blocks/obs-studio-set-text.png?raw=true" alt="Set Text" title="OBS Studio - Set Text" /></a>
+<a href="#streaming"><img src="multi-actions/blocks/obs-studio-streaming.png?raw=true" alt="Streaming" title="OBS Studio - Streaming" /></a>
+<a href="#switch-scene"><img src="multi-actions/blocks/obs-studio-switch-scene.png?raw=true" alt="Switch Scene" title="OBS Studio - Switch Scene" /></a>
+<a href="#source-selected"><img src="multi-actions/blocks/obs-studio-source-selected.png?raw=true" alt="Source Selected" title="OBS Studio - Source Selected" /></a>
+<a href="#lock-source"><img src="multi-actions/blocks/obs-studio-lock-source.png?raw=true" alt="Lock Source" title="OBS Studio - Lock Source" /></a>
+<a href="#toggle-source"><img src="multi-actions/blocks/obs-studio-toggle-source.png?raw=true" alt="Toggle Source" title="OBS Studio - Toggle Source" /></a>
+<a href="#toggle-filter"><img src="multi-actions/blocks/obs-studio-toggle-filter.png?raw=true" alt="Toggle Filter" title="OBS Studio - Toggle Filter" /></a>
+<a href="#virtualcam"><img src="multi-actions/blocks/obs-studio-virtualcam.png?raw=true" alt="Virtual Camera" title="OBS Studio - Virtual Camera" /></a>
 
 ## Spotify
-<a href="#play-pause"><img src="multi-actions/icons/spotify-play-pause.png?raw=true" alt="Play/Pause " title="Spotify - Play/Pause " /></a>
-<a href="#prev-next"><img src="multi-actions/icons/spotify-prev-next.png?raw=true" alt="Prev/Next" title="Spotify - Prev/Next" /></a>
-<a href="#repeat"><img src="multi-actions/icons/spotify-repeat.png?raw=true" alt="Repeat" title="Spotify - Repeat" /></a>
-<a href="#shuffle"><img src="multi-actions/icons/spotify-shuffle.png?raw=true" alt="Shuffle" title="Spotify - Shuffle" /></a>
-<a href="#volume"><img src="multi-actions/icons/spotify-volume.png?raw=true" alt="Volume" title="Spotify - Volume" /></a>
+<a href="#play-pause"><img src="multi-actions/blocks/spotify-play-pause.png?raw=true" alt="Play/Pause " title="Spotify - Play/Pause " /></a>
+<a href="#prev-next"><img src="multi-actions/blocks/spotify-prev-next.png?raw=true" alt="Prev/Next" title="Spotify - Prev/Next" /></a>
+<a href="#repeat"><img src="multi-actions/blocks/spotify-repeat.png?raw=true" alt="Repeat" title="Spotify - Repeat" /></a>
+<a href="#shuffle"><img src="multi-actions/blocks/spotify-shuffle.png?raw=true" alt="Shuffle" title="Spotify - Shuffle" /></a>
+<a href="#volume"><img src="multi-actions/blocks/spotify-volume.png?raw=true" alt="Volume" title="Spotify - Volume" /></a>
 
 ## Twitch
-<a href="#action"><img src="multi-actions/icons/twitch-action.png?raw=true" alt="Action" title="Twitch - Action" /></a>
-<a href="#announce"><img src="multi-actions/icons/twitch-announce.png?raw=true" alt="Announce" title="Twitch - Announce" /></a>
-<a href="#first-message"><img src="multi-actions/icons/twitch-first-message.png?raw=true" alt="First Message" title="Twitch - First Message" /></a>
-<a href="#ban"><img src="multi-actions/icons/twitch-ban.png?raw=true" alt="Ban" title="Twitch - Ban" /></a>
-<a href="#chat-clear"><img src="multi-actions/icons/twitch-chat-clear.png?raw=true" alt="Chat Clear" title="Twitch - Chat Clear" /></a>
-<a href="#command"><img src="multi-actions/icons/twitch-command.png?raw=true" alt="Command" title="Twitch - Command" /></a>
-<a href="#community-pay-forward"><img src="multi-actions/icons/twitch-community-pay-forward.png?raw=true" alt="Community Pay Forward" title="Twitch - Community Pay Forward" /></a>
-<a href="#community-sub"><img src="multi-actions/icons/twitch-community-sub.png?raw=true" alt="Community Sub" title="Twitch - Community Sub" /></a>
-<a href="#emote-only"><img src="multi-actions/icons/twitch-emote-only.png?raw=true" alt="Emote Only" title="Twitch - Emote Only" /></a>
-<a href="#followers-only"><img src="multi-actions/icons/twitch-followers-only.png?raw=true" alt="Followers Only" title="Twitch - Followers Only" /></a>
-<a href="#gift-paid-upgrade"><img src="multi-actions/icons/twitch-gift-paid-upgrade.png?raw=true" alt="Gift Paid Upgrade" title="Twitch - Gift Paid Upgrade" /></a>
-<a href="#host"><img src="multi-actions/icons/twitch-host.png?raw=true" alt="Host" title="Twitch - Host" /></a>
-<a href="#hosted"><img src="multi-actions/icons/twitch-hosted.png?raw=true" alt="Hosted" title="Twitch - Hosted" /></a>
-<a href="#info"><img src="multi-actions/icons/twitch-info.png?raw=true" alt="Info" title="Twitch - Info" /></a>
-<a href="#message"><img src="multi-actions/icons/twitch-message.png?raw=true" alt="Message" title="Twitch - Message" /></a>
-<a href="#message-delay"><img src="multi-actions/icons/twitch-message-delay.png?raw=true" alt="Message Delay" title="Twitch - Message Delay" /></a>
-<a href="#message-remove"><img src="multi-actions/icons/twitch-message-remove.png?raw=true" alt="Message Remove" title="Twitch - Message Remove" /></a>
-<a href="#delete-message"><img src="multi-actions/icons/twitch-delete-message.png?raw=true" alt="Delete Message" title="Twitch - Delete Message" /></a>
-<a href="#prime-community-gift"><img src="multi-actions/icons/twitch-prime-community-gift.png?raw=true" alt="Prime Community Gift" title="Twitch - Prime Community Gift" /></a>
-<a href="#prime-paid-upgrade"><img src="multi-actions/icons/twitch-prime-paid-upgrade.png?raw=true" alt="Prime Paid Upgrade" title="Twitch - Prime Paid Upgrade" /></a>
-<a href="#raid"><img src="multi-actions/icons/twitch-raid.png?raw=true" alt="Raid" title="Twitch - Raid" /></a>
-<a href="#raid-cancel"><img src="multi-actions/icons/twitch-raid-cancel.png?raw=true" alt="Raid Cancel" title="Twitch - Raid Cancel" /></a>
-<a href="#redemption"><img src="multi-actions/icons/twitch-redemption.png?raw=true" alt="Redemption" title="Twitch - Redemption" /></a>
-<a href="#reward-gift"><img src="multi-actions/icons/twitch-reward-gift.png?raw=true" alt="Reward Gift" title="Twitch - Reward Gift" /></a>
-<a href="#ritual"><img src="multi-actions/icons/twitch-ritual.png?raw=true" alt="Ritual" title="Twitch - Ritual" /></a>
-<a href="#slow"><img src="multi-actions/icons/twitch-slow.png?raw=true" alt="Slow Mode" title="Twitch - Slow Mode" /></a>
-<a href="#standard-pay-forward"><img src="multi-actions/icons/twitch-standard-pay-forward.png?raw=true" alt="Standard Pay Forward" title="Twitch - Standard Pay Forward" /></a>
-<a href="#sub"><img src="multi-actions/icons/twitch-sub.png?raw=true" alt="Subscribe" title="Twitch - Subscribe" /></a>
-<a href="#resub"><img src="multi-actions/icons/twitch-resub.png?raw=true" alt="Subscribe Again" title="Twitch - Subscribe Again" /></a>
-<a href="#sub-extend"><img src="multi-actions/icons/twitch-sub-extend.png?raw=true" alt="Subscribe Extend" title="Twitch - Subscribe Extend" /></a>
-<a href="#sub-gift"><img src="multi-actions/icons/twitch-sub-gift.png?raw=true" alt="Subscribe Gift" title="Twitch - Subscribe Gift" /></a>
-<a href="#subs-only"><img src="multi-actions/icons/twitch-subs-only.png?raw=true" alt="Subscribers Only" title="Twitch - Subscribers Only" /></a>
-<a href="#timeout"><img src="multi-actions/icons/twitch-timeout.png?raw=true" alt="Timeout" title="Twitch - Timeout" /></a>
-<a href="#unhost"><img src="multi-actions/icons/twitch-unhost.png?raw=true" alt="Unhost" title="Twitch - Unhost" /></a>
-<a href="#unique-message"><img src="multi-actions/icons/twitch-unique-message.png?raw=true" alt="Unique Message" title="Twitch - Unique Message" /></a>
-<a href="#whisper"><img src="multi-actions/icons/twitch-whisper.png?raw=true" alt="Whisper" title="Twitch - Whisper" /></a>
+<a href="#action"><img src="multi-actions/blocks/twitch-action.png?raw=true" alt="Action" title="Twitch - Action" /></a>
+<a href="#announce"><img src="multi-actions/blocks/twitch-announce.png?raw=true" alt="Announce" title="Twitch - Announce" /></a>
+<a href="#first-message"><img src="multi-actions/blocks/twitch-first-message.png?raw=true" alt="First Message" title="Twitch - First Message" /></a>
+<a href="#ban"><img src="multi-actions/blocks/twitch-ban.png?raw=true" alt="Ban" title="Twitch - Ban" /></a>
+<a href="#chat-clear"><img src="multi-actions/blocks/twitch-chat-clear.png?raw=true" alt="Chat Clear" title="Twitch - Chat Clear" /></a>
+<a href="#command"><img src="multi-actions/blocks/twitch-command.png?raw=true" alt="Command" title="Twitch - Command" /></a>
+<a href="#community-pay-forward"><img src="multi-actions/blocks/twitch-community-pay-forward.png?raw=true" alt="Community Pay Forward" title="Twitch - Community Pay Forward" /></a>
+<a href="#community-sub"><img src="multi-actions/blocks/twitch-community-sub.png?raw=true" alt="Community Sub" title="Twitch - Community Sub" /></a>
+<a href="#emote-only"><img src="multi-actions/blocks/twitch-emote-only.png?raw=true" alt="Emote Only" title="Twitch - Emote Only" /></a>
+<a href="#followers-only"><img src="multi-actions/blocks/twitch-followers-only.png?raw=true" alt="Followers Only" title="Twitch - Followers Only" /></a>
+<a href="#gift-paid-upgrade"><img src="multi-actions/blocks/twitch-gift-paid-upgrade.png?raw=true" alt="Gift Paid Upgrade" title="Twitch - Gift Paid Upgrade" /></a>
+<a href="#host"><img src="multi-actions/blocks/twitch-host.png?raw=true" alt="Host" title="Twitch - Host" /></a>
+<a href="#hosted"><img src="multi-actions/blocks/twitch-hosted.png?raw=true" alt="Hosted" title="Twitch - Hosted" /></a>
+<a href="#info"><img src="multi-actions/blocks/twitch-info.png?raw=true" alt="Info" title="Twitch - Info" /></a>
+<a href="#message"><img src="multi-actions/blocks/twitch-message.png?raw=true" alt="Message" title="Twitch - Message" /></a>
+<a href="#message-delay"><img src="multi-actions/blocks/twitch-message-delay.png?raw=true" alt="Message Delay" title="Twitch - Message Delay" /></a>
+<a href="#message-remove"><img src="multi-actions/blocks/twitch-message-remove.png?raw=true" alt="Message Remove" title="Twitch - Message Remove" /></a>
+<a href="#delete-message"><img src="multi-actions/blocks/twitch-delete-message.png?raw=true" alt="Delete Message" title="Twitch - Delete Message" /></a>
+<a href="#prime-community-gift"><img src="multi-actions/blocks/twitch-prime-community-gift.png?raw=true" alt="Prime Community Gift" title="Twitch - Prime Community Gift" /></a>
+<a href="#prime-paid-upgrade"><img src="multi-actions/blocks/twitch-prime-paid-upgrade.png?raw=true" alt="Prime Paid Upgrade" title="Twitch - Prime Paid Upgrade" /></a>
+<a href="#raid"><img src="multi-actions/blocks/twitch-raid.png?raw=true" alt="Raid" title="Twitch - Raid" /></a>
+<a href="#raid-cancel"><img src="multi-actions/blocks/twitch-raid-cancel.png?raw=true" alt="Raid Cancel" title="Twitch - Raid Cancel" /></a>
+<a href="#redemption"><img src="multi-actions/blocks/twitch-redemption.png?raw=true" alt="Redemption" title="Twitch - Redemption" /></a>
+<a href="#reward-gift"><img src="multi-actions/blocks/twitch-reward-gift.png?raw=true" alt="Reward Gift" title="Twitch - Reward Gift" /></a>
+<a href="#ritual"><img src="multi-actions/blocks/twitch-ritual.png?raw=true" alt="Ritual" title="Twitch - Ritual" /></a>
+<a href="#slow"><img src="multi-actions/blocks/twitch-slow.png?raw=true" alt="Slow Mode" title="Twitch - Slow Mode" /></a>
+<a href="#standard-pay-forward"><img src="multi-actions/blocks/twitch-standard-pay-forward.png?raw=true" alt="Standard Pay Forward" title="Twitch - Standard Pay Forward" /></a>
+<a href="#sub"><img src="multi-actions/blocks/twitch-sub.png?raw=true" alt="Subscribe" title="Twitch - Subscribe" /></a>
+<a href="#resub"><img src="multi-actions/blocks/twitch-resub.png?raw=true" alt="Subscribe Again" title="Twitch - Subscribe Again" /></a>
+<a href="#sub-extend"><img src="multi-actions/blocks/twitch-sub-extend.png?raw=true" alt="Subscribe Extend" title="Twitch - Subscribe Extend" /></a>
+<a href="#sub-gift"><img src="multi-actions/blocks/twitch-sub-gift.png?raw=true" alt="Subscribe Gift" title="Twitch - Subscribe Gift" /></a>
+<a href="#subs-only"><img src="multi-actions/blocks/twitch-subs-only.png?raw=true" alt="Subscribers Only" title="Twitch - Subscribers Only" /></a>
+<a href="#timeout"><img src="multi-actions/blocks/twitch-timeout.png?raw=true" alt="Timeout" title="Twitch - Timeout" /></a>
+<a href="#unhost"><img src="multi-actions/blocks/twitch-unhost.png?raw=true" alt="Unhost" title="Twitch - Unhost" /></a>
+<a href="#unique-message"><img src="multi-actions/blocks/twitch-unique-message.png?raw=true" alt="Unique Message" title="Twitch - Unique Message" /></a>
+<a href="#whisper"><img src="multi-actions/blocks/twitch-whisper.png?raw=true" alt="Whisper" title="Twitch - Whisper" /></a>
