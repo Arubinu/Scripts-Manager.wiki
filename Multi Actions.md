@@ -110,7 +110,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Launch:</u> when the application is launched.</li>
         <li><u>Closing:</u> when the application has stopped.</li>
       </ul>
-      <br /><br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>app-status:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> identifier of the detected process.</li>
         <li><u>app-status:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> name of the detected process (without the program extension).</li>
@@ -163,7 +163,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     <td>Send a request (like a web browser) to the given address.
       <br /><br /><u>URL $\textcolor{lightblue}{*}$:</u> the internet address to which to make the request.
       <br /><u>Method:</u> the method can have several values such as GET, POST, PUT, DELETE, and many others.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>http-request:status $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> the HTTP code returned by the targeted site (eg. 404).</li>
         <li><u>http-request:body $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the data returned by the site in question (often in HTML or JSON format).</li>
@@ -203,6 +203,10 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
       <br /><br /><u>Title $\textcolor{lightblue}{*}$:</u> bold text noted above the message (leaving empty, it will be replaced by $\textcolor{orange}{Scripts\ Manager}$).
       <br /><u>Message $\textcolor{lightblue}{*}$:</u> it indicates the intention of the notification (eg. Launch of the current stream...).
       <br /><u>Icon:</u> by clicking on the ellipsis, a dialog box will open asking for the icon to be displayed to the left of the title and message (leaving empty, it will be replaced by the $\textcolor{orange}{Scripts\ Manager}$ icon).
+      <br /><br /><img src="multi-actions/input.png?raw=true" width="12" alt="" /> This block receives the following variables:
+      <ul>
+        <li><u>notification:icon $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> replaces notification icon if not set.</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -286,7 +290,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Connection:</u> when connecting a peripheral.</li>
         <li><u>Disconnection:</u> when disconnecting a peripheral.</li>
       </ul>
-      <br /><br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>usb-detection:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> peripheral name given by the manufacturer.</li>
         <li><u>usb-detection:manufacturer $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> name of the manufacturer of this peripheral.</li>
@@ -429,6 +433,11 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
       <br /><u>Message $\textcolor{lightblue}{*}$:</u> placed above the block (can contain $\textcolor{orange}{@everyone}$ if needed).
       <br /><u>Inline 1 $\textcolor{lightblue}{*}$:</u> title and text of the first column of information.
       <br /><u>Inline 2 $\textcolor{lightblue}{*}$:</u> title and text of the second column of information.
+      <br /><br /><img src="multi-actions/input.png?raw=true" width="12" alt="" /> This block receives the following variables:
+      <ul>
+        <li><u>discord:thumbnail $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> replace message thumbnail if not set.</li>
+        <li><u>discord:big-image $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> replaces the large message image if not set.</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -473,7 +482,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Opened:</u> when connecting to the websocket.</li>
         <li><u>Closed:</u> when disconnecting the websocket.</li>
       </ul>
-      <br /><br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>obs-studio:connection $\textit{\textcolor{lime}{(scope:\ Global,\ type:\ Boolean)}}$:</u> allows to know if $\textcolor{orange}{OBS\ Studio}$ is connected to $\textcolor{orange}{Scripts\ Manager}$.</li>
       </ul>
@@ -506,7 +515,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Toggle:</u> if the state is $\textcolor{orange}{On}$, it will change to $\textcolor{orange}{Off}$, and vice versa.</li>
         <li><u>Off:</u> reacts when deactivated for green block or deactivated for orange block.</li>
       </ul>
-      <br /><br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>obs-studio:recording $\textit{\textcolor{lime}{(scope:\ Global,\ type:\ Boolean)}}$:</u> allows you to know if a recording is in progress or not.</li>
       </ul>
@@ -530,7 +539,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Toggle:</u> if the state is $\textcolor{orange}{On}$, it will change to $\textcolor{orange}{Off}$, and vice versa.</li>
         <li><u>Off:</u> reacts when deactivated for green block or deactivated for orange block.</li>
       </ul>
-      <br /><br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>obs-studio:replay $\textit{\textcolor{lime}{(scope:\ Global,\ type:\ Boolean)}}$:</u> allows you to know if a replay is in progress or not.</li>
       </ul>
@@ -578,7 +587,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Toggle:</u> if the state is $\textcolor{orange}{On}$, it will change to $\textcolor{orange}{Off}$, and vice versa.</li>
         <li><u>Off:</u> reacts when deactivated for green block or deactivated for orange block.</li>
       </ul>
-      <br /><br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>obs-studio:streaming $\textit{\textcolor{lime}{(scope:\ Global,\ type:\ Boolean)}}$:</u> allows you to know if a streaming is in progress or not.</li>
       </ul>
@@ -596,7 +605,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     </td>
     <td>When changing scene or to change scene (green block reacts to all changes if no scene is selected).
       <br /><br /><u>Scene name:</u> list all existing scenes (if left blank, reacts for everyone).
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>obs-studio:switch-scene $\textit{\textcolor{lime}{(scope:\ Global,\ type:\ String)}}$:</u> gives the name of the currently displayed scene.</li>
       </ul>
@@ -612,7 +621,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     <td>When a source is selected in the source list of $\textcolor{orange}{OBS\ Studio}$.
       <br /><br /><u>Scene name:</u> list all existing scenes (if left blank, reacts for everyone).
       <br /><u>Source name:</u> list all existing sources (if left blank, reacts for everyone).
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>obs-studio:source-selected:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> identifier of the selected source.</li>
         <li><u>obs-studio:source-selected:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> selected source name.</li>
@@ -638,7 +647,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Toggle:</u> if the state is $\textcolor{orange}{On}$, it will change to $\textcolor{orange}{Off}$, and vice versa.</li>
         <li><u>Off:</u> reacts when deactivated for green block or deactivated for orange block.</li>
       </ul>
-      <br /><br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>obs-studio:lock-source:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> source id locked or unlocked.</li>
         <li><u>obs-studio:lock-source:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> source name locked or unlocked.</li>
@@ -665,7 +674,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Toggle:</u> if the state is $\textcolor{orange}{Show}$, it will change to $\textcolor{orange}{Hide}$, and vice versa.</li>
         <li><u>Hide:</u> reacts when deactivated for green block or deactivated for orange block.</li>
       </ul>
-      <br /><br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>obs-studio:toggle-source:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> source id.</li>
         <li><u>obs-studio:toggle-source:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> source name.</li>
@@ -693,7 +702,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Toggle:</u> if the state is $\textcolor{orange}{Show}$, it will change to $\textcolor{orange}{Hide}$, and vice versa.</li>
         <li><u>Hide:</u> reacts when deactivated for green block or deactivated for orange block.</li>
       </ul>
-      <br /><br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>obs-studio:toggle-filter:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> filter name.</li>
         <li><u>obs-studio:toggle-filter:source $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> source name of this filter.</li>
@@ -718,7 +727,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Toggle:</u> if the state is $\textcolor{orange}{Start}$, it will change to $\textcolor{orange}{Stop}$, and vice versa.</li>
         <li><u>Stop:</u> reacts when deactivated for green block or deactivated for orange block.</li>
       </ul>
-      <br /><br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>obs-studio:virtualcam $\textit{\textcolor{lime}{(scope:\ Global,\ type:\ Boolean)}}$:</u> allows you to know if the virtual camera is in progress or not.</li>
       </ul>
@@ -742,6 +751,10 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     <td width="200"><a href="multi-actions/visuals/inputs-spotify-add-to-queue.png?raw=true"><img src="multi-actions/visuals/inputs-spotify-add-to-queue.png?raw=true" alt="" /></a></td>
     <td>Adds the first track found to the play queue.
       <br /><br /><u>Track $\textcolor{lightblue}{*}$:</u> specifies the song/music to add to the list.
+      <br /><br /><img src="multi-actions/input.png?raw=true" width="12" alt="" /> This block receives the following variables:
+      <ul>
+        <li><u>spotify:search[0]:uri $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> add the track (returned by other $\textcolor{orange}{Spotify}$ blocks) to the queue.</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -758,6 +771,10 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Play:</u> plays, and launches the track if specified.</li>
         <li><u>Toggle:</u> if the state is $\textcolor{orange}{Play}$, it will change to $\textcolor{orange}{Pause}$, and vice versa.</li>
         <li><u>Pause:</u> pauses the current listening.</li>
+      </ul>
+      <br /><img src="multi-actions/input.png?raw=true" width="12" alt="" /> This block receives the following variables:
+      <ul>
+        <li><u>spotify:search[0]:uri $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> add the track (returned by other $\textcolor{orange}{Spotify}$ blocks) to the queue.</li>
       </ul>
     </td>
   </tr>
@@ -801,7 +818,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     <td width="200"><a href="multi-actions/visuals/both-spotify-search.png?raw=true"><img src="multi-actions/visuals/both-spotify-search.png?raw=true" alt="" /></a></td>
     <td>Look for the tracks you are looking for.
       <br /><br /><u>Track $\textcolor{lightblue}{*}$:</u> specifies the song/music to search for.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>spotify:search:total $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> number of results returned by the search.</li>
         <li><u>spotify:search[ $\textcolor{cyan}{i}$ ]:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> track name number $\textcolor{cyan}{i}$ (starts at 0).</li>
@@ -900,6 +917,24 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
       <br /><u>Case sensitive:</u> must have the same upper and lower case if the box is checked, otherwise <code>GooD</code> and <code>good</code> are considered identical.
       <br /><u>Contains sentence:</u> the word can be anywhere in the message if the box is checked, otherwise the message must be exactly as entered.
       <br /><u>Type of viewer:</u> check the boxes corresponding to the types of viewers who can operate the block.
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
+      <ul>
+        <li><u>twitch:message $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> message sent by the user on the chat.</li>
+        <li><u>twitch:message:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> identifier of the received message.</li>
+        <li><u>twitch:message:date and twitch:message:time:</u> date of receipt of the action (refer to date and time variables which are presented in the same way).</li>
+        <li><u>twitch:message:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> returns `Action` in this case.</li>
+        <li><u>twitch:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> unique user identifier.</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
+        <li><u>twitch:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> lowercase username.</li>
+        <li><u>twitch:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> user name including the capitals chosen by the user.</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -917,6 +952,24 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
       <br /><u>Case sensitive:</u> must have the same upper and lower case if the box is checked, otherwise <code>GooD</code> and <code>good</code> are considered identical.
       <br /><u>Contains sentence:</u> the word can be anywhere in the message if the box is checked, otherwise the message must be exactly as entered.
       <br /><u>Type of viewer:</u> check the boxes corresponding to the types of viewers who can operate the block.
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
+      <ul>
+        <li><u>twitch:message $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> message sent by the user on the chat.</li>
+        <li><u>twitch:message:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> identifier of the received message.</li>
+        <li><u>twitch:message:date and twitch:message:time:</u> date of receipt of the announcement (refer to date and time variables which are presented in the same way).</li>
+        <li><u>twitch:message:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> returns `Announce` in this case.</li>
+        <li><u>twitch:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> unique user identifier.</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
+        <li><u>twitch:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> lowercase username.</li>
+        <li><u>twitch:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> user name including the capitals chosen by the user.</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -932,7 +985,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     <td>Reacts to ban a user or to ban one.
       <br /><br /><u>User $\textcolor{lightblue}{*}$:</u> targeted user.
       <br /><u>Reason $\textcolor{lightblue}{*}$:</u> the reason why the ban took place.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:ban:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
         <li><u>twitch:ban:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
@@ -962,7 +1015,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
   <tr>
     <td width="200"><a href="multi-actions/visuals/outputs-twitch-cheer.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-cheer.png?raw=true" alt="" /></a></td>
     <td>When bits are sent by a viewer.</td>
-    <br /><br />This block returns the following variables:
+    <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
     <ul>
       <li><u>twitch:cheer:bits $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> number of bits received.</li>
       <li><u>twitch:cheer:message $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> message including bit emotes.</li>
@@ -979,11 +1032,25 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     <td>When a command is written in the chat (a command is a keyword preceded by an exclamation mark).
       <br /><br /><u>Command:</u> name of the command to capture, do not put the exclamation mark before (if left blank, reacts to all messages).
       <br /><u>Type of viewer:</u> check the boxes corresponding to the types of viewers who can operate the block.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
-        <li><u>twitch:cheer:bits $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> number of bits received.</li>
-        <li><u>twitch:cheer:message $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> message including bit emotes.</li>
-        <li><u>twitch:cheer:anonymous $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> whether the sending of bits is done anonymously.</li>
+        <li><u>twitch:command $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> command used (without the exclamation point).</li>
+        <li><u>twitch:command:arguments $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the following words the name of the command.</li>
+        <li><u>twitch:command:argument[ $\textcolor{cyan}{i}$ ] $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> each word following the command name separately (replace the $\textcolor{cyan}{i}$ with a number starting with zero).</li>
+        <li><u>twitch:message:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> identifier of the received message.</li>
+        <li><u>twitch:message:date and twitch:message:time:</u> date command received (refer to date and time variables which are presented in the same way).</li>
+        <li><u>twitch:message:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> returns `Command` in this case.</li>
+        <li><u>twitch:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> unique user identifier.</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
+        <li><u>twitch:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> lowercase username.</li>
+        <li><u>twitch:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> user name including the capitals chosen by the user.</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
       </ul>
     </td>
   </tr>
@@ -995,14 +1062,22 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
   <tr>
     <td width="200"><a href="multi-actions/visuals/outputs-twitch-community-pay-forward.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-community-pay-forward.png?raw=true" alt="" /></a></td>
     <td>Fires when a user pays forward a subscription that was gifted to them to the community.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:all:user:id and twitch:community-pay-forward:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
         <li><u>twitch:all:user:name and twitch:community-pay-forward:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
         <li><u>twitch:all:user:display and twitch:community-pay-forward:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username as displayed in chat.</li>
-        <li><u>twitch:community-pay-forward:original:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:community-pay-forward:original:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:community-pay-forward:original:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
+        <li><u>twitch:community-pay-forward:original:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the user ID of the original gifter.</li>
+        <li><u>twitch:community-pay-forward:original:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the name of the original gifter.</li>
+        <li><u>twitch:community-pay-forward:original:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the display name of the original gifter.</li>
       </ul>
     </td>
   </tr>
@@ -1014,16 +1089,24 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
   <tr>
     <td width="200"><a href="multi-actions/visuals/outputs-twitch-community-sub.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-community-sub.png?raw=true" alt="" /></a></td>
     <td>Fires when a user gifts random subscriptions to the community of a channel.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:all:user:id and twitch:community-sub:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
         <li><u>twitch:all:user:name and twitch:community-sub:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
         <li><u>twitch:all:user:display and twitch:community-sub:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username as displayed in chat.</li>
-        <li><u>twitch:community-sub:original:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:community-sub:original:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:community-sub:original:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:community-sub:count $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> .</li>
-        <li><u>twitch:community-sub:plan:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
+        <li><u>twitch:community-sub:original:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the user ID of the user that gifted the subscription(s).</li>
+        <li><u>twitch:community-sub:original:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the name of the user that gifted the subscription(s).</li>
+        <li><u>twitch:community-sub:original:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the display name of the user that gifted the subscription(s).</li>
+        <li><u>twitch:community-sub:count $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> the user ID of the user that gifted the subscription(s).</li>
+        <li><u>twitch:community-sub:plan:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the plan ID of the subscription(s).</li>
       </ul>
     </td>
   </tr>
@@ -1039,6 +1122,10 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
       <ul>
         <li><u>All:</u> delete all chat messages.</li>
         <li><u>By variable:</u> Will delete the message received by another $\textcolor{orange}{Twitch}$ block.</li>
+      </ul>
+      <br /><img src="multi-actions/input.png?raw=true" width="12" alt="" /> This block receives the following variables:
+      <ul>
+        <li><u>twitch:message-id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> delete the message with its id (returned by other $\textcolor{orange}{Twitch}$ blocks).</li>
       </ul>
     </td>
   </tr>
@@ -1059,7 +1146,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Both:</u> reacts as much to activation as to deactivation.</li>
         <li><u>Off:</u> deactivate emote only mode.</li>
       </ul>
-      <br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:emote-only:enabled $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> whether the option is enabled or not.</li>
       </ul>
@@ -1081,6 +1168,53 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
       <u>Case sensitive <em>(in message type)</em>:</u> must have the same upper and lower case if the box is checked, otherwise <code>GooD</code> and <code>good</code> are considered identical.
       <br /><u>Contains sentence <em>(in message type)</em>:</u> the word can be anywhere in the message if the box is checked, otherwise the message must be exactly as entered.
       <br /><u>Type of viewer:</u> check the boxes corresponding to the types of viewers who can operate the block.
+      <br /><br /><img src="multi-actions/input.png?raw=true" width="12" alt="" /> This block receives and returns the following variables:
+      <ul>
+        <li><u>twitch:users $\textit{\textcolor{lime}{(scope:\ Global,\ type:\ Array)}}$:</u> checks for users who have already spoken (reset by setting the variable to <code>false</code> with the $\textcolor{orange}{Variable Setter}$ block).</li>
+        <li><u>twitch:message $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> message sent by the user on the chat.</li>
+        <li><u>twitch:message:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> identifier of the received message.</li>
+        <li><u>twitch:message:date and twitch:message:time:</u> date message received (refer to date and time variables which are presented in the same way).</li>
+        <li><u>twitch:message:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> returns `Message` in this case.</li>
+        <li><u>twitch:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> unique user identifier.</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
+        <li><u>twitch:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> lowercase username.</li>
+        <li><u>twitch:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> user name including the capitals chosen by the user.</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
+      </ul>
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
+      <ul>
+        <li><u>twitch:users $\textit{\textcolor{lime}{(scope:\ Global,\ type:\ Array)}}$:</u> list of all users who spoke.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### Twitch - Follow
+
+<table>
+  <tr>
+    <td width="200"><a href="multi-actions/visuals/outputs-twitch-follow.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-follow.png?raw=true" alt="" /></a></td>
+    <td>Know when the first message occurs after the launch of the live, or at the first message of each user.
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
+      <ul>
+        <li><u>twitch:all:user:id and twitch:follow:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
+        <li><u>twitch:all:user:name and twitch:follow:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
+        <li><u>twitch:all:user:display and twitch:follow:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username as displayed in chat.</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -1100,7 +1234,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>Both:</u> reacts as much to activation as to deactivation.</li>
         <li><u>Off:</u> deactivate followers only mode.</li>
       </ul>
-      <br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:follower-only:enabled $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> whether the option is enabled or not.</li>
       </ul>
@@ -1115,11 +1249,11 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     <td width="200"><a href="multi-actions/visuals/both-twitch-game.png?raw=true"><img src="multi-actions/visuals/both-twitch-game.png?raw=true" alt="" /></a></td>
     <td>Searches for information about the game or category.
       <br /><br /><u>Game:</u> game or category for which information will be retrieved.
-      <br />This block returns the following variables:
+      <br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:game:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> unique number representing the game or category.</li>
         <li><u>twitch:game:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> name written as featured by $\textcolor{orange}{Twitch}$.</li>
-        <li><u>twitch:game:image $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> game or category image (includes two values to replace <code>width</code> and <code>height</code>).</li>
+        <li><u>twitch:game:image $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> game or category image (includes two values to replace <code>{width}</code> and <code>{height}</code>).</li>
       </ul>
     </td>
   </tr>
@@ -1131,15 +1265,21 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
   <tr>
     <td width="200"><a href="multi-actions/visuals/outputs-twitch-gift-paid-upgrade.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-gift-paid-upgrade.png?raw=true" alt="" /></a></td>
     <td>Fires when a user upgrades their gift subscription to a paid subscription in a channel.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:all:user:id and twitch:gift-paid-upgrade:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
         <li><u>twitch:all:user:name and twitch:gift-paid-upgrade:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
         <li><u>twitch:all:user:display and twitch:gift-paid-upgrade:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username as displayed in chat.</li>
-        <li><u>twitch:gift-paid-upgrade:original:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:gift-paid-upgrade:original:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:gift-paid-upgrade:original:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:gift-paid-upgrade:plan:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
+        <li><u>twitch:gift-paid-upgrade:original:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the name of the user that gifted the original subscription.</li>
+        <li><u>twitch:gift-paid-upgrade:original:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the display name of the user that gifted the original subscription.</li>
       </ul>
     </td>
   </tr>
@@ -1155,10 +1295,10 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     </td>
     <td>Share someone else's live directly to their own channel, or react when sharing a channel's live (this feature was announced as deprecated).
       <br /><br /><u>Channel $\textcolor{lightblue}{*}$:</u> name of the channel to take into account.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:host:channel $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> name of the channel to take into account.</li>
-        <li><u>twitch:host:count $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number of users viewing this share.</li>
+        <li><u>twitch:host:count $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> number of users viewing this share.</li>
       </ul>
     </td>
   </tr>
@@ -1171,10 +1311,10 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     <td width="200"><a href="multi-actions/visuals/outputs-twitch-hosted.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-hosted.png?raw=true" alt="" /></a></td>
     <td>React when shared to another channel (this feature was announced as deprecated).
       <br /><br /><u>Channel:</u> name of the channel to take into account.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:hosted:channel $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> name of the channel to take into account (so your channel).</li>
-        <li><u>twitch:hosted:count $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number of users viewing this share.</li>
+        <li><u>twitch:hosted:count $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> number of users viewing this share.</li>
       </ul>
     </td>
   </tr>
@@ -1192,7 +1332,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     <td>Triggers when channel information changes, retrieves channel information, or changes channel information.
       <br /><br /><u>Status $\textcolor{lightblue}{*}$:</u> channel live title.
       <br /><u>Game $\textcolor{lightblue}{*}$:</u> game or category of live.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:channel:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
         <li><u>twitch:channel:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username as displayed in chat.</li>
@@ -1200,7 +1340,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
         <li><u>twitch:channel:lang $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> channel language.</li>
         <li><u>twitch:channel:game:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> unique number representing the game or category.</li>
         <li><u>twitch:channel:game:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> name written as featured by $\textcolor{orange}{Twitch}$.</li>
-        <li><u>twitch:channel:game:image $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> game or category image (includes two values to replace <code>width</code> and <code>height</code>).</li>
+        <li><u>twitch:channel:game:image $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> game or category image (includes two values to replace <code>{width}</code> and <code>{height}</code>).</li>
       </ul>
     </td>
   </tr>
@@ -1219,6 +1359,24 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
       <br /><u>Case sensitive:</u> must have the same upper and lower case if the box is checked, otherwise <code>GooD</code> and <code>good</code> are considered identical.
       <br /><u>Contains sentence:</u> the word can be anywhere in the message if the box is checked, otherwise the message must be exactly as entered.
       <br /><u>Type of viewer:</u> check the boxes corresponding to the types of viewers who can operate the block.
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
+      <ul>
+        <li><u>twitch:message $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> message sent by the user on the chat.</li>
+        <li><u>twitch:message:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> identifier of the received message.</li>
+        <li><u>twitch:message:date and twitch:message:time:</u> date message received (refer to date and time variables which are presented in the same way).</li>
+        <li><u>twitch:message:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> returns `Message` in this case.</li>
+        <li><u>twitch:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> unique user identifier.</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
+        <li><u>twitch:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> lowercase username.</li>
+        <li><u>twitch:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> user name including the capitals chosen by the user.</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -1249,6 +1407,15 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
       <br /><u>Case sensitive:</u> must have the same upper and lower case if the box is checked, otherwise <code>GooD</code> and <code>good</code> are considered identical.
       <br /><u>Contains sentence:</u> the word can be anywhere in the message if the box is checked, otherwise the message must be exactly as entered.
       <br /><u>Type of viewer:</u> check the boxes corresponding to the types of viewers who can operate the block.
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
+      <ul>
+        <li><u>twitch:message $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> message sent by the user on the chat.</li>
+        <li><u>twitch:message:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> identifier of the received message.</li>
+        <li><u>twitch:message:date and twitch:message:time:</u> date the message was deleted (refer to date and time variables which are presented in the same way).</li>
+        <li><u>twitch:message:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> returns `MessageRemove` in this case.</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
+        <li><u>twitch:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> lowercase username.</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -1259,15 +1426,19 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
   <tr>
     <td width="200"><a href="multi-actions/visuals/outputs-twitch-prime-community-gift.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-prime-community-gift.png?raw=true" alt="" /></a></td>
     <td>Fires when a user gifts a Twitch Prime benefit to the channel.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:all:user:id and twitch:prime-community-gift:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
         <li><u>twitch:all:user:name and twitch:prime-community-gift:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
         <li><u>twitch:all:user:display and twitch:prime-community-gift:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username as displayed in chat.</li>
-        <li><u>twitch:prime-community-gift:original:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:prime-community-gift:original:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:prime-community-gift:original:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:prime-community-gift:plan:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
       </ul>
     </td>
   </tr>
@@ -1279,12 +1450,12 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
   <tr>
     <td width="200"><a href="multi-actions/visuals/outputs-twitch-prime-paid-upgrade.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-prime-paid-upgrade.png?raw=true" alt="" /></a></td>
     <td>Fires when a user upgrades their Prime subscription to a paid subscription in a channel.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:all:user:id and twitch:prime-paid-upgrade:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
         <li><u>twitch:all:user:name and twitch:prime-paid-upgrade:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
         <li><u>twitch:all:user:display and twitch:prime-paid-upgrade:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username as displayed in chat.</li>
-        <li><u>twitch:prime-paid-upgrade:plan:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
+        <li><u>twitch:prime-paid-upgrade:plan:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the plan ID of the subscription.</li>
       </ul>
     </td>
   </tr>
@@ -1300,10 +1471,21 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     </td>
     <td>Allows you to raid (which brings viewers to another channel), or reacts when another channel sends their viewers to your channel.
       <br /><br /><u>Channel $\textcolor{lightblue}{*}$:</u> name of the channel to take into account.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:raid:channel $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> name of the channel to take into account.</li>
-        <li><u>twitch:raid:count $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number of users viewing this share.</li>
+        <li><u>twitch:raid:count $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> number of users viewing this share.</li>
+        <li><u>twitch:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> unique user identifier.</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
+        <li><u>twitch:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> lowercase username.</li>
+        <li><u>twitch:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> user name including the capitals chosen by the user.</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
       </ul>
     </td>
   </tr>
@@ -1328,6 +1510,21 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     <td width="200"><a href="multi-actions/visuals/outputs-twitch-redemption.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-redemption.png?raw=true" alt="" /></a></td>
     <td>Triggers when a viewer activates a reward using their channel points.
       <br /><br /><u>Reward:</u> relevant reward (if left blank, reacts to all rewards).
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
+      <ul>
+        <li><u>twitch:all:user:id and twitch:redemption:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
+        <li><u>twitch:all:user:name and twitch:redemption:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
+        <li><u>twitch:all:user:display and twitch:redemption:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username as displayed in chat.</li>
+        <li><u>twitch:redemption:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> unique reward identifier.</li>
+        <li><u>twitch:redemption:title $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> reward title.</li>
+        <li><u>twitch:redemption:prompt $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> reward comment.</li>
+        <li><u>twitch:redemption:cost $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> how many points the reward costs.</li>
+        <li><u>twitch:redemption:queued $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> whether the reward gets added to the request queue..</li>
+        <li><u>twitch:redemption:images:1x $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> web address of the reduced size image.</li>
+        <li><u>twitch:redemption:images:2x $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> web address of the medium size image.</li>
+        <li><u>twitch:redemption:images:4x $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> web address of the large image.</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -1337,7 +1534,21 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
 <table>
   <tr>
     <td width="200"><a href="multi-actions/visuals/outputs-twitch-reward-gift.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-reward-gift.png?raw=true" alt="" /></a></td>
-    <td>Fires when a user gifts rewards during a special event.</td>
+    <td>Fires when a user gifts rewards during a special event.
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
+      <ul>
+        <li><u>twitch:all:user:id and twitch:reward:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
+        <li><u>twitch:all:user:name and twitch:reward:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
+        <li><u>twitch:all:user:display and twitch:reward:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username as displayed in chat.</li>
+        <li><u>twitch:reward:original:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the user ID of the gifter.</li>
+        <li><u>twitch:reward:original:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the name of the gifter.</li>
+        <li><u>twitch:reward:original:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the display name of the gifter.</li>
+        <li><u>twitch:reward:count $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> the amount of rewards that were shared.</li>
+        <li><u>twitch:reward:domain $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the domain of the reward, i.e. an identifier of the special event that caused these rewards..</li>
+        <li><u>twitch:reward:shared $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> the amount of total rewards the user shared..</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
@@ -1346,7 +1557,24 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
 <table>
   <tr>
     <td width="200"><a href="multi-actions/visuals/outputs-twitch-ritual.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-ritual.png?raw=true" alt="" /></a></td>
-    <td>Fires when a user performs a "ritual" in a channel (new user).</td>
+    <td>Fires when a user performs a "ritual" in a channel (new user).
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
+      <ul>
+        <li><u>twitch:ritual:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> ritual name (here `new_chatter`).</li>
+        <li><u>twitch:ritual:message $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> ritual message.</li>
+        <li><u>twitch:all:user:id and twitch:ritual:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
+        <li><u>twitch:all:user:name and twitch:ritual:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
+        <li><u>twitch:all:user:display and twitch:ritual:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username as displayed in chat.</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
@@ -1394,17 +1622,25 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
   <tr>
     <td width="200"><a href="multi-actions/visuals/outputs-twitch-resub.png?raw=true"><img src="multi-actions/visuals/outputs-twitch-resub.png?raw=true" alt="" /></a></td>
     <td>Fires when a user resubscribes to a channel.
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:all:user:id and twitch:subscribe:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
+        <li><u>twitch:user:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the type of the user (possible values are undefined, 'mod', 'global_mod', 'admin' and 'staff').</li>
         <li><u>twitch:all:user:name and twitch:subscribe:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
         <li><u>twitch:all:user:display and twitch:subscribe:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username as displayed in chat.</li>
-        <li><u>twitch:subscribe:message $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:subscribe:months $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:subscribe:plan:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:subscribe:plan:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:subscribe:streak $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
-        <li><u>twitch:subscribe:prime $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> .</li>
+        <li><u>twitch:user:color $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username color displayed in chat.</li>
+        <li><u>twitch:flags:broadcaster $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from the streamer (the one who owns the chain, so you).</li>
+        <li><u>twitch:flags:founder $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> the first participants in the chain once the affiliation is activated.</li>
+        <li><u>twitch:flags:moderator $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the message comes from a channel moderator.</li>
+        <li><u>twitch:flags:subscriber $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if the user is currently subscribed to the channel.</li>
+        <li><u>twitch:flags:vip $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> if you have given the role of VIP to this user.</li>
+        <li><u>twitch:flags:follower $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> lets you know if the user is following the channel.</li>
+        <li><u>twitch:subscribe:message $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> message sent with this subscription notification.</li>
+        <li><u>twitch:subscribe:months $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> the number of total months of subscriptions for the channel.</li>
+        <li><u>twitch:subscribe:plan:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> the plan ID of the subscription.</li>
+        <li><u>twitch:subscribe:plan:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u>the plan name of the subscription .</li>
+        <li><u>twitch:subscribe:streak $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Number)}}$:</u> the number of consecutive months of subscriptions for the channel.</li>
+        <li><u>twitch:subscribe:prime $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ Boolean)}}$:</u> whether the subscription was "paid" for with Twitch Prime.</li>
       </ul>
     </td>
   </tr>
@@ -1459,7 +1695,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
       <br /><br /><u>User $\textcolor{lightblue}{*}$:</u> targeted user.
       <br /><u>Reason $\textcolor{lightblue}{*}$:</u> the reason the temporary ban occurred.
       <br /><u>Duration:</u> duration after which the ban will end automatically (in seconds).
-      <br /><br />This block returns the following variables:
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:timeout:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> number representing the Twitch user (does not change on name change).</li>
         <li><u>twitch:timeout:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
@@ -1516,6 +1752,15 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
       <br /><u>Message $\textcolor{lightblue}{*}$:</u> message sent for orange block, or message received from a user for green block (if left blank, reacts to all messages).
       <br /><u>Case sensitive:</u> must have the same upper and lower case if the box is checked, otherwise <code>GooD</code> and <code>good</code> are considered identical.
       <br /><u>Contains sentence:</u> the word can be anywhere in the message if the box is checked, otherwise the message must be exactly as entered.
+      <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
+      <ul>
+        <li><u>twitch:message $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> message sent by the user on the chat.</li>
+        <li><u>twitch:message:date and twitch:message:time:</u> date message received (refer to date and time variables which are presented in the same way).</li>
+        <li><u>twitch:message:type $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> returns `Whisper` in this case.</li>
+        <li><u>twitch:user:id $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> unique user identifier.</li>
+        <li><u>twitch:user:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> lowercase username.</li>
+        <li><u>twitch:user:display $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> user name including the capitals chosen by the user.</li>
+      </ul>
     </td>
   </tr>
 </table>
