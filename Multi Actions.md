@@ -1332,6 +1332,7 @@ $\textcolor{lightblue}{*}$: This star symbolizes that the input box supports var
     <td>Triggers when channel information changes, retrieves channel information, or changes channel information.
       <br /><br /><u>Status $\textcolor{lightblue}{*}$:</u> channel live title.
       <br /><u>Game $\textcolor{lightblue}{*}$:</u> game or category of live.
+      <br /><u>Channel $\textcolor{lightblue}{*}$:</u> twitch channel for which to retrieve the information.
       <br /><br /><img src="multi-actions/output.png?raw=true" width="12" alt="" /> This block returns the following variables:
       <ul>
         <li><u>twitch:channel:name $\textit{\textcolor{lime}{(scope:\ Next,\ type:\ String)}}$:</u> username (like the one shown but all lowercase).</li>
